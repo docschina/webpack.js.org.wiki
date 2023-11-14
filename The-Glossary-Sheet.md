@@ -1,0 +1,44 @@
+# webpack 翻译参考
+
+**针对特定词汇的讨论请翻阅 issue，若未能寻得相关讨论，请开启新的 issue**。
+
+- 本术语表只适用于该术语作为整体概念时的翻译参考，当其作为概念的一部分时，视具体情况翻译。
+
+## webpack 中英文对照表
+
+|          术语           |      译文       |
+| :--------------------- | :------------- |
+| development / production | 开发环境/生产环境 |
+
+> 待补充。
+
+## 通用
+
+|       原文        |       译文        |
+| :--------------- | :--------------- |
+|   Code linters    |   代码检查工具    |
+|      example      |       示例        |
+|    For example    |       例如        |
+|     Importing     |     如何引入      |
+|  In this chapter  |      本章节       |
+|       Note        |       注意        |
+|      opt-in       |       可选        |
+|     Overview      |       概览        |
+|     Reference     |       参考        |
+|      section      |       章节        |
+|        Tip        |       提示        |
+|     Tutorial      |       教程        |
+| Try it on CodePen | 在 CodePen 上尝试 |
+|    What's next    |     下节预告      |
+
+## 无需翻译的内容
+
+|       术语       |
+| :-------------- |
+|    bundle    |
+|    chunk     |
+
+## 不需翻译的链接
+
+- Wikipedia
+- MDN
