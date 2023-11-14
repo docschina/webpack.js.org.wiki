@@ -19,6 +19,7 @@
 |   Code linters    |   代码检查工具    |
 |      example      |       示例        |
 |    For example    |       例如        |
+| Getting Started | 起步 |
 |     Importing     |     如何引入      |
 |  In this chapter  |      本章节       |
 |       Note        |       注意        |
