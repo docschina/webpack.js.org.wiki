@@ -1,1 +1,1 @@
-Welcome to the webpack.js.org wiki!
+词汇表：https://github.com/docschina/webpack.js.org/wiki/The-Glossary-Sheet
