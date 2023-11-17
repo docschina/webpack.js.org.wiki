@@ -9,8 +9,9 @@
 |          术语           |      译文       |
 | :--------------------- | :------------- |
 | asset | 资源 |
-| bundle (n.) | - |
+| bundle (n.) | https://github.com/docschina/webpack.js.org/issues/1823 |
 | bundle (v.) | 打包 |
+| bundler (n.) | 打包器 |
 | development / production | 开发环境/生产环境 |
 
 > 待补充。
@@ -39,7 +40,7 @@
 
 |       术语       |
 | :-------------- |
-|    bundle    |
+|    bundle(n.)    |
 |    chunk     |
 
 ## 不需翻译的链接
