@@ -49,6 +49,7 @@
 | manifest |
 | source map |
 | package.json 中的 scripts |
+| web server |
 
 ## 不需翻译的链接
 
