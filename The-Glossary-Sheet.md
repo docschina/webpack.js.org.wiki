@@ -18,6 +18,7 @@
 | entry | > 当 entry 作为 webpack 配置文件中的术语时，同样翻译为「入口起点」 |
 | development / production | 开发环境/生产环境 |
 | hot module replacement | 热模块替换 |
+| middleware | 中间件 |
 | watch mode | 观察模式 |
 | wrapper | 包装器 |
 
