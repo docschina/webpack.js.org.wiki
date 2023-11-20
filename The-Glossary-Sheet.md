@@ -19,6 +19,8 @@
 | development / production | 开发环境/生产环境 |
 | hot module replacement | 热模块替换 |
 | middleware | 中间件 |
+| prefetch | 预获取 |
+| preload | 预加载 |
 | watch mode | 观察模式 |
 | wrapper | 包装器 |
 
