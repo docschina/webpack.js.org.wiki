@@ -46,6 +46,7 @@
 |    bundle (n.)    |
 |    chunk     |
 | manifest |
+| source map |
 
 ## 不需翻译的链接
 
