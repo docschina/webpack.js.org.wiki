@@ -19,8 +19,7 @@
 | development / production | 开发环境/生产环境 |
 | hot module replacement | 热模块替换 |
 | watch mode | 观察模式 |
-
-> 待补充。
+| wrapper | 包装器 |
 
 ## 通用
 
