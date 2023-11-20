@@ -43,11 +43,11 @@
 ## 无需翻译的内容
 
 |       术语       | 补充 |
-| :-------------- | |
-|    bundle (n.)    | |
-|    chunk     | |
-| manifest | |
-| source map | |
+| :-------------- | - |
+|    bundle (n.)    | - |
+|    chunk     | - |
+| manifest | - |
+| source map | - |
 | scripts | package.json 含义下的 scripts 不翻译，否则翻译为「脚本」 |
 | web server | 当 server(s) 单独出现时，如果指代的就是 web server，那么同样不翻译，否则翻译为「服务器 」 |
 
