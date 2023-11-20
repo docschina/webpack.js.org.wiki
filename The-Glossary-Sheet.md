@@ -48,6 +48,7 @@
 |    chunk     |
 | manifest |
 | source map |
+| package.json 中的 scripts |
 
 ## 不需翻译的链接
 
