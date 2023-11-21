@@ -21,6 +21,7 @@
 | middleware | 中间件 |
 | prefetch | 预获取 |
 | preload | 预加载 |
+| substitution | 可替换模板字符串 |
 | watch mode | 观察模式 |
 | wrapper | 包装器 |
 
