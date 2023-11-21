@@ -9,6 +9,7 @@
 |          术语           |      译文       |
 | :--------------------- | :------------- |
 | asset | 资源 |
+| boilerplate | 引导模板 |
 | build | 构建 |
 | bundle (n.) | https://github.com/docschina/webpack.js.org/issues/1823 |
 | bundle (v.) | 打包 |
