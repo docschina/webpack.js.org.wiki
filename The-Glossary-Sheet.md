@@ -56,6 +56,7 @@
 | runtime | 可以将其翻译为「运行时」，但是仍然建议保留英文 |
 | source map | - |
 | scripts | package.json 含义下的 scripts 不翻译，否则翻译为「脚本」 |
+| tree shaking | - |
 | web server | 当 server(s) 单独出现时，如果指代的就是 web server，那么同样不翻译，否则翻译为「服务器 」 |
 
 ## 不需翻译的链接
