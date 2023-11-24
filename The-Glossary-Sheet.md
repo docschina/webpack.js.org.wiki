@@ -19,6 +19,7 @@
 | entry | > 当 entry 作为 webpack 配置文件中的术语时，同样翻译为「入口起点」 |
 | development / production | 开发环境/生产环境 |
 | hot module replacement | 热模块替换 |
+| mangle | 破坏 |
 | middleware | 中间件 |
 | prefetch | 预获取 |
 | poll mode | 轮询模式 |
