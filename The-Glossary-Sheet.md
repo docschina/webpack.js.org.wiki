@@ -24,6 +24,7 @@
 | prefetch | 预获取 |
 | poll mode | 轮询模式 |
 | preload | 预加载 |
+| scope | 作用域（unscoped 无作用域的）
 | substitution | 可替换模板字符串 |
 | watch mode | 观察模式 |
 | wrapper | 包装器 |
