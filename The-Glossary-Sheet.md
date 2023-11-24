@@ -21,6 +21,7 @@
 | hot module replacement | 热模块替换 |
 | mangle | 破坏 |
 | middleware | 中间件 |
+| nonce | 一次性随机数 |
 | prefetch | 预获取 |
 | poll mode | 轮询模式 |
 | preload | 预加载 |
