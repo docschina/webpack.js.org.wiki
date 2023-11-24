@@ -15,8 +15,8 @@
 | bundle (v.) | 打包 |
 | bundler (n.) | 打包器 |
 | code splitting | 代码分离 |
+| entry | 入口（或入口起点）|
 | entry points | 入口起点 |
-| entry | > 当 entry 作为 webpack 配置文件中的术语时，同样翻译为「入口起点」 |
 | development / production | 开发环境/生产环境 |
 | hot module replacement | 热模块替换 |
 | mangle | 破坏 |
