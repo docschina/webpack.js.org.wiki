@@ -18,7 +18,7 @@
 | entry | 入口（或入口起点）|
 | entry points | 入口起点 |
 | development / production | 开发环境/生产环境 |
-| hot module replacement | 热模块替换 |
+| hot module replacement | 模块热替换 |
 | mangle | 破坏 |
 | middleware | 中间件 |
 | nonce | 一次性随机数 |
