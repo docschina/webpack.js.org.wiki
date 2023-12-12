@@ -13,7 +13,7 @@
 | build | 构建 |
 | bundle (n.) | [#1823](https://github.com/docschina/webpack.js.org/issues/1823) |
 | bundle (v.) | 打包 |
-| bundler (n.) | 打包器 |
+| bundler (n.) | 捆绑器 |
 | code splitting | 代码分离 |
 | dead code | 死代码 |
 | entry | 入口（或入口起点）|
