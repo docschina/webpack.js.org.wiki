@@ -11,10 +11,11 @@
 | asset | 资源 |
 | boilerplate | 引导模板 |
 | build | 构建 |
-| bundle (n.) | https://github.com/docschina/webpack.js.org/issues/1823 |
+| bundle (n.) | #1823 |
 | bundle (v.) | 打包 |
 | bundler (n.) | 打包器 |
 | code splitting | 代码分离 |
+| dead code | 死代码 |
 | entry | 入口（或入口起点）|
 | entry points | 入口起点 |
 | development / production | 开发环境/生产环境 |
