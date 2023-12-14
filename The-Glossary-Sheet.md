@@ -55,6 +55,7 @@
 
 |       术语       | 补充 |
 | :-------------- | - |
+| bailout | - |
 |    bundle (n.)    | - |
 |    chunk     | - |
 | manifest | - |
